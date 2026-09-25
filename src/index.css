@@ -1,0 +1,236 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", var(--font-sans);
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --shadow-elegant: 0 4px 20px -2px rgba(0, 0, 0, 0.05), 0 2px 8px -1px rgba(0, 0, 0, 0.03);
+  --shadow-elegant-lg: 0 10px 30px -5px rgba(0, 0, 0, 0.08), 0 4px 12px -2px rgba(0, 0, 0, 0.04);
+}
+
+@layer base {
+  body {
+    @apply bg-neutral-50 text-neutral-900 font-sans antialiased transition-colors duration-200;
+  }
+}
+
+/* ==========================================
+   ✦ HIGH-CONTRAST DARK THEME ENGINE ✦
+   ========================================== */
+
+/* Root Level Backgrounds & Base Text */
+.dark,
+.dark body,
+.dark #taskflow-root,
+.dark #login-screen-container {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+/* Overlay / Modal Backdrops */
+.dark .fixed.inset-0.bg-black\/40 {
+  background-color: rgba(0, 0, 0, 0.8) !important;
+}
+
+/* Panel Backgrounds (standard white box cards & dialogs) */
+.dark .bg-white,
+.dark .bg-white\/90,
+.dark .bg-white\/95 {
+  background-color: #0c0c0c !important;
+}
+
+.dark .bg-neutral-50,
+.dark .bg-neutral-50\/40,
+.dark .bg-neutral-50\/50,
+.dark .bg-neutral-50\/60,
+.dark .bg-neutral-100,
+.dark .bg-neutral-100\/60,
+.dark .bg-gray-50,
+.dark .bg-slate-50 {
+  background-color: #121212 !important;
+}
+
+.dark .bg-neutral-100\/50,
+.dark .bg-neutral-100\/80 {
+  background-color: #171717 !important;
+}
+
+/* Main Headers, Footers & Navigation Panels */
+.dark #app-header {
+  background-color: rgba(12, 12, 12, 0.98) !important;
+}
+
+.dark #tabs-subheader {
+  background-color: #0c0c0c !important;
+}
+
+.dark #app-footer {
+  background-color: #0c0c0c !important;
+}
+
+/* Sharp, High-Contrast Borders */
+.dark .border,
+.dark .border-t,
+.dark .border-b,
+.dark .border-l,
+.dark .border-r,
+.dark .border-neutral-200,
+.dark .border-neutral-200\/85,
+.dark .border-neutral-200\/70,
+.dark .border-neutral-200\/55,
+.dark .border-neutral-300,
+.dark .border-gray-200,
+.dark .border-slate-200 {
+  border-color: #262626 !important;
+}
+
+/* Divide rules inside task rows or lists */
+.dark .divide-y > :not([hidden]) ~ :not([hidden]) {
+  border-color: #262626 !important;
+}
+
+/* Interactive Element Hover States */
+.dark .hover\:bg-neutral-50:hover,
+.dark .hover\:bg-neutral-100:hover,
+.dark .hover\:bg-neutral-100\/90:hover,
+.dark .hover\:bg-gray-50:hover,
+.dark .hover\:bg-slate-50:hover {
+  background-color: #1a1a1a !important;
+}
+
+/* High Contrast Main Typography Overrides */
+.dark .text-neutral-950,
+.dark .text-neutral-900,
+.dark .text-slate-900,
+.dark .text-gray-900 {
+  color: #ffffff !important;
+}
+
+.dark .text-neutral-800,
+.dark .text-neutral-700,
+.dark .text-slate-800,
+.dark .text-slate-700,
+.dark .text-gray-800,
+.dark .text-gray-700 {
+  color: #f5f5f5 !important;
+}
+
+.dark .text-neutral-600,
+.dark .text-neutral-500,
+.dark .text-slate-600,
+.dark .text-slate-500,
+.dark .text-gray-600,
+.dark .text-gray-500 {
+  color: #cccccc !important;
+}
+
+.dark .text-neutral-400,
+.dark .text-slate-400,
+.dark .text-gray-400 {
+  color: #737373 !important;
+}
+
+/* Custom Interactive Controls & Inputs */
+.dark input,
+.dark select,
+.dark textarea {
+  background-color: #121212 !important;
+  color: #ffffff !important;
+  border-color: #333333 !important;
+}
+
+.dark input:focus,
+.dark select:focus,
+.dark textarea:focus {
+  border-color: #ffffff !important;
+  outline: none !important;
+  box-shadow: 0 0 0 1px #ffffff !important;
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: #525252 !important;
+}
+
+/* Priority & Category Badge Status Overrides */
+.dark .bg-indigo-50 {
+  background-color: rgba(99, 102, 241, 0.15) !important;
+}
+
+.dark .bg-amber-50 {
+  background-color: rgba(245, 158, 11, 0.15) !important;
+}
+
+.dark .bg-emerald-50 {
+  background-color: rgba(16, 185, 129, 0.15) !important;
+}
+
+.dark .bg-rose-50 {
+  background-color: rgba(239, 68, 68, 0.15) !important;
+}
+
+.dark .text-indigo-700,
+.dark .text-indigo-800,
+.dark .text-indigo-850 {
+  color: #c7d2fe !important;
+}
+
+.dark .text-amber-700,
+.dark .text-amber-800,
+.dark .text-amber-850 {
+  color: #fde047 !important;
+}
+
+.dark .text-emerald-700,
+.dark .text-emerald-800,
+.dark .text-emerald-850 {
+  color: #a7f3d0 !important;
+}
+
+.dark .text-rose-700,
+.dark .text-rose-800,
+.dark .text-rose-850 {
+  color: #fecaca !important;
+}
+
+/* Inactive Sidebar / Tab Button Texts */
+.dark .text-neutral-500 {
+  color: #a3a3a3 !important;
+}
+
+.dark .hover\:text-neutral-900:hover {
+  color: #ffffff !important;
+}
+
+/* Enhanced High-Contrast Card Shadows */
+.dark .shadow-elegant,
+.dark .shadow-elegant-lg {
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.9), 0 2px 8px -1px rgba(0, 0, 0, 0.7) !important;
+}
+
+/* Tone Down Floating Decorative Orbs */
+.dark .bg-indigo-500\/10 {
+  background-color: rgba(99, 102, 241, 0.01) !important;
+}
+.dark .bg-sky-400\/8 {
+  background-color: rgba(56, 189, 248, 0.005) !important;
+}
+.dark .bg-rose-500\/6 {
+  background-color: rgba(244, 63, 94, 0.005) !important;
+}
+
+/* Quicklogin presets on Login Screen */
+.dark .bg-neutral-100\/60 {
+  background-color: #1a1a1a !important;
+}
+.dark .hover\:bg-neutral-100\/90:hover {
+  background-color: #262626 !important;
+}
+
+/* Dropdowns & User Session Wrapper */
+.dark .bg-neutral-50 {
+  background-color: #121212 !important;
+}
+

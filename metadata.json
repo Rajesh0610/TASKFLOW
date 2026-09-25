@@ -1,0 +1,6 @@
+{
+  "name": "TaskFlow",
+  "description": "An elegant, high-contrast, single-screen task and workflow manager featuring interactive boards, subtask checklists, and priority analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
